@@ -13,9 +13,11 @@ and nothing it reads leaves your browser.
 
 ## Install
 
-**The extension** is in review at the Chrome Web Store and at Firefox Add-ons. Until the
-listings are live, each [release](https://github.com/wireprobe/wireprobe/releases) carries the
-builds the stores receive, and
+**The extension** is in the
+[Chrome Web Store](https://chromewebstore.google.com/detail/dhilkkojoefhemjjpbfgimelhdkiikbe).
+It is in review at Firefox Add-ons. Until that listing is live, each
+[release](https://github.com/wireprobe/wireprobe/releases) carries the builds the stores
+receive, and
 [Installation](https://github.com/wireprobe/wireprobe/blob/main/docs/installation.md) says how
 to load one.
 
