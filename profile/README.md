@@ -14,10 +14,10 @@ and nothing it reads leaves your browser.
 ## Install
 
 **The extension** is in the
-[Chrome Web Store](https://chromewebstore.google.com/detail/dhilkkojoefhemjjpbfgimelhdkiikbe).
-It is in review at Firefox Add-ons. Until that listing is live, each
-[release](https://github.com/wireprobe/wireprobe/releases) carries the builds the stores
-receive, and
+[Chrome Web Store](https://chromewebstore.google.com/detail/dhilkkojoefhemjjpbfgimelhdkiikbe)
+and at [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/wireprobe/).
+Each [release](https://github.com/wireprobe/wireprobe/releases) also carries the builds the
+stores receive, and
 [Installation](https://github.com/wireprobe/wireprobe/blob/main/docs/installation.md) says how
 to load one.
 
